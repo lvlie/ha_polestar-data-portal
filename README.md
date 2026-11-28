@@ -21,7 +21,7 @@
   <br>
   <a href="https://github.com/lvlie/ha_polestar-data-portal/issues"><img alt="Issues" src="https://img.shields.io/github/issues/lvlie/ha_polestar-data-portal"></a>
   <a href="https://github.com/lvlie/ha_polestar-data-portal/commits/master"><img alt="Last commit" src="https://img.shields.io/github/last-commit/lvlie/ha_polestar-data-portal"></a>
-  <img alt="Maintained" src="https://img.shields.io/badge/maintained-yes-brightgreen.svg">
+  <img alt="Maintained" src="https://img.shields.io/badge/maintained-no-red.svg">
 </p>
 
 <p align="center">
@@ -30,6 +30,13 @@
 </p>
 
 ---
+
+> [!CAUTION]
+> **This project is archived and no longer maintained.** I no longer own a
+> Polestar, so I can't test or develop this integration any more. I'm happy
+> to hand the project over to anyone willing to take it on — open a
+> discussion or reach out via my GitHub profile, or simply fork it and carry
+> it forward.
 
 > [!IMPORTANT]
 > **EU and EEA only.** The Polestar Data Portal exists because of the
