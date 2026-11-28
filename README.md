@@ -34,8 +34,8 @@
 > [!CAUTION]
 > **This project is archived and no longer maintained.** I no longer own a
 > Polestar, so I can't test or develop this integration any more. I'm happy
-> to hand the project over to anyone willing to take it on — open a
-> discussion or reach out via my GitHub profile, or simply fork it and carry
+> to hand the project over to anyone willing to take it on — contact me via
+> my [GitHub profile](https://github.com/lvlie), or simply fork it and carry
 > it forward.
 
 > [!IMPORTANT]
